@@ -10,6 +10,7 @@
  - 生成数据
 
 结构：
+
 数据-> encoder -> code 
 
 code -> decoder -> 数据
